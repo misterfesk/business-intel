@@ -1,0 +1,28 @@
+﻿name: business-intel
+version: 0.4.0
+requires_env:
+  - name: BUSINESS_INTEL_SEARCH_BACKEND
+    description: "Web search method: leave blank for automatic (recommended), or type exa, firecrawl, searxng, or keenable"
+    secret: false
+  - name: EXA_API_KEY
+    description: "Free search key for web research if you chose exa above (about a minute to get; skip this if you chose another method above)"
+    url: "https://exa.ai"
+    secret: true
+description: "Client homework and business intelligence: research a counterpart's business, people, market, recent changes and stated priorities, and deliver a sourced brief for a useful client conversation."
+author: business-intel project
+license: MIT
+repository: https://github.com/misterfesk/hermes-business-intel
+provides_tools:
+  - episode_open
+  - episode_get
+  - counterpart_resolve
+  - counterpart_candidates
+  - counterpart_confirm
+  - sources_discover
+  - source_fetch
+  - brief_assemble
+  - correction_record
+  - outcome_record
+python_dependencies:
+  - "trafilatura>=1.12,<3"
+  - "jinja2>=3.1,<4"
