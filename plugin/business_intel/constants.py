@@ -1,14 +1,14 @@
-﻿"""Shared constants for the business-intel plugin.
+"""Shared constants for the business-intel plugin.
 
-Values here are named, revisitable defaults (technical plan Â§3.9), not gates.
-Budget caps come from plan v1 Â§12/D-09 as amended by the free-first cost rule
+Values here are named, revisitable defaults (technical plan §3.9), not gates.
+Budget caps come from plan v1 §12/D-09 as amended by the free-first cost rule
 under MVP defaults: Exa is free-tier only and no paid fallback exists.
 """
 
 SCHEMA_VERSION = "1"
 DB_SCHEMA_VERSION = 2
 
-# P16 typed absences (technical plan Â§3.3). Never represent absence as emptiness.
+# P16 typed absences (technical plan §3.3). Never represent absence as emptiness.
 ABSENCE_STATES = (
     "not found",
     "not disclosed",
@@ -18,7 +18,7 @@ ABSENCE_STATES = (
     "unknown",
 )
 
-# Six-label kind taxonomy (technical plan Â§3.2, problem register P18).
+# Six-label kind taxonomy (technical plan §3.2, problem register P18).
 KIND_LABELS = (
     "observation",
     "attributed statement",

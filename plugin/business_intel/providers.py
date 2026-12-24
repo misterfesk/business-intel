@@ -1,7 +1,7 @@
-﻿"""User-chosen search/fetch backends.
+"""User-chosen search/fetch backends.
 
 Backends sit behind the existing SearchAdapter / Fetcher shapes. All HTTP is
-stdlib urllib â€” no new dependencies. Keys live below the tool boundary:
+stdlib urllib — no new dependencies. Keys live below the tool boundary:
 adapters read them through an env getter at call time and never surface them
 (or config URLs, or provider response bodies) in results or errors.
 

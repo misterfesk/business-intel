@@ -132,7 +132,7 @@ The synthetic example below illustrates the structured, seven-section dossier de
 Install from the `#plugin` subdirectory via the official Hermes CLI and verify that the host loads the manifest cleanly:
 
 ```bash
-hermes plugins install https://github.com/misterfesk/hermes-business-intel.git#plugin --enable
+hermes plugins install https://github.com/misterfesk/business-intel.git#plugin --enable
 hermes plugins list
 hermes plugins doctor business-intel
 ```

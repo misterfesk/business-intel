@@ -1,6 +1,6 @@
-﻿"""Source discovery: web search behind a search-adapter interface (M3).
+"""Source discovery: web search behind a search-adapter interface (M3).
 
-Discovery returns candidate source refs only â€” never facts. Query terms come
+Discovery returns candidate source refs only — never facts. Query terms come
 only from the resolved-entity record via the query builder; free model text
 (and objective/offer/supplied text in particular) never enters an external
 query. Provider keys are read by plugin code below the tool boundary and are
@@ -378,7 +378,7 @@ def sources_discover(ledger, args: dict, *, search_adapter=None, **_context) -> 
         "ok", episode_id=episode_id, entity_id=entity["id"], discovery_class=discovery_class,
         query_used=query, candidates=candidates, facts_created=0,
         absence_state=None if candidates else "not found",
-        note="Candidates only â€” no facts exist until source_fetch verifies quotes.",
+        note="Candidates only — no facts exist until source_fetch verifies quotes.",
         cost={"exa_search_calls": attempts}, **warn,
     )
 

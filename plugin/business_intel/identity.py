@@ -1,4 +1,4 @@
-﻿"""Identity candidate discovery + deterministic user confirmation.
+"""Identity candidate discovery + deterministic user confirmation.
 
 Pre-resolution candidate discovery is tightly scoped: the
 search query is built by code only from the counterpart name exactly as given
@@ -217,14 +217,14 @@ def counterpart_candidates(ledger, args: dict, *, search_adapter=None, **_contex
         return envelope(
             "ok", episode_id=episode_id, query_used=query, candidates=[],
             absence_state="unknown",
-            note="Identity search returned no candidates (unknown â€” not evidence "
+            note="Identity search returned no candidates (unknown — not evidence "
             "the counterpart does not exist).",
             cost={"exa_search_calls": attempts}, **warn,
         )
     return envelope(
         "ok", episode_id=episode_id, query_used=query, candidates=stored,
         absence_state=None,
-        note="Candidates only, kept separate and unmerged â€” none resolves the "
+        note="Candidates only, kept separate and unmerged — none resolves the "
         "counterpart until the user picks one and counterpart_confirm is called.",
         cost={"exa_search_calls": attempts}, **warn,
     )
@@ -320,7 +320,7 @@ COUNTERPART_CANDIDATES_SCHEMA = {
         "Look up identity candidates for the episode's unresolved counterpart. The search "
         "query is built by code only from the counterpart name as given (plus the supplied "
         "link's company/profile slug); do not supply query, name, domain, or link text. "
-        "Results are unmerged candidates kept separate â€” present them plainly (name, website "
+        "Results are unmerged candidates kept separate — present them plainly (name, website "
         "domain, source) and only call counterpart_confirm after the user picks one. Platform "
         "results (e.g. LinkedIn) carry no resolvable domain. Each call charges the episode's "
         "search budget; when it is exhausted this returns budget_exhausted instead of searching."

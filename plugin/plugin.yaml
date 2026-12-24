@@ -1,4 +1,4 @@
-﻿name: business-intel
+name: business-intel
 version: 0.4.0
 requires_env:
   - name: BUSINESS_INTEL_SEARCH_BACKEND
@@ -11,7 +11,7 @@ requires_env:
 description: "Client homework and business intelligence: research a counterpart's business, people, market, recent changes and stated priorities, and deliver a sourced brief for a useful client conversation."
 author: business-intel project
 license: MIT
-repository: https://github.com/misterfesk/hermes-business-intel
+repository: https://github.com/misterfesk/business-intel
 provides_tools:
   - episode_open
   - episode_get

@@ -1,4 +1,4 @@
-﻿"""User-facing `/biz` entry point.
+"""User-facing `/biz` entry point.
 
 Host-independent: builds the kickoff instruction handed to the model
 conversation and the plain-language texts the command handler returns.
@@ -20,7 +20,7 @@ SETUP_GUIDANCE = (
     "search key and none is saved yet, re-run the same install command "
     "(hermes plugins install ...) and type the key into its secure prompt; "
     "to change an already-saved search method or key, edit your Hermes "
-    "home .env file and restart Hermes â€” never paste a key into the chat "
+    "home .env file and restart Hermes — never paste a key into the chat "
     "itself. If you would rather not, say so and the research will continue "
     "with what is already known, clearly marked as partial because web "
     "search was skipped."
@@ -31,7 +31,7 @@ KEY_REJECTED_GUIDANCE = (
     "replaced. Re-running the install command only prompts for values that "
     "are not yet saved, so to replace an already-saved key or change your "
     "search method, update it in your Hermes home .env file and restart "
-    "Hermes â€” never paste a key into the chat itself. You can also "
+    "Hermes — never paste a key into the chat itself. You can also "
     "continue without web search, and the brief will say so."
 )
 

@@ -1,4 +1,4 @@
-﻿"""Tool result envelope shared by all model-facing handlers (plan Â§5)."""
+"""Tool result envelope shared by all model-facing handlers (plan §5)."""
 
 from __future__ import annotations
 

@@ -1,9 +1,9 @@
-﻿"""Counterpart resolution + jurisdiction routing (M2).
+"""Counterpart resolution + jurisdiction routing (M2).
 
 Hard rule: no silent identity merges. Resolution happens only on an exact
 identifier/domain match that no other supplied identifier contradicts;
 anything else is an ambiguity set kept separate, or an unresolved typed
-absence. A supplied link is a routing signal only â€” its host is never treated
+absence. A supplied link is a routing signal only — its host is never treated
 as the counterpart's own domain. Register-grade proof follows the entity's
 persisted provenance, never the mere fact of a later identifier match.
 Jurisdiction is routed from evidence, cheapest signal first, and initial
@@ -402,7 +402,7 @@ def counterpart_resolve(
         )
 
     # Adapter infrastructure failed and produced nothing: typed inaccessible,
-    # with the failure in the routing log â€” not "not found" (P39/P16).
+    # with the failure in the routing log — not "not found" (P39/P16).
     if adapter_errors and adapters:
         existing = ledger.episode_absences(episode_id)
         if not any(a["field_key"] == "identity" and a["absence_state"] == "inaccessible" for a in existing):
@@ -472,7 +472,7 @@ def counterpart_resolve(
 COUNTERPART_RESOLVE_SCHEMA = {
     "name": "counterpart_resolve",
     "description": (
-        "Resolve the episode's counterpart to a single entity â€” only on an exact register "
+        "Resolve the episode's counterpart to a single entity — only on an exact register "
         "number, LEI, or domain match. Name matches and look-alikes are returned as an "
         "ambiguity set kept strictly separate; never merge them and never pick one yourself. "
         "Jurisdiction is routed from the user's hint, supplied link, and domain signals, and "

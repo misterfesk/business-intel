@@ -1,4 +1,4 @@
-﻿"""Relevance-bridge and objective-angle gating (P02/P13): code, not skill text.
+"""Relevance-bridge and objective-angle gating (P02/P13): code, not skill text.
 
 Objective angles unlock whenever an objective is supplied (for non-sales and
 sales conversations alike) and must never imply an unprovided offer.

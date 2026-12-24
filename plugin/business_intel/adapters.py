@@ -1,8 +1,8 @@
-﻿"""Register-adapter registry (adapters incremental, as config).
+"""Register-adapter registry (adapters incremental, as config).
 
 No register adapter ships until a real episode demands one. Adding a
 jurisdiction later means adding one adapter implementation plus one registry
-configuration entry and fixtures â€” no core change. The fake adapter exists
+configuration entry and fixtures — no core change. The fake adapter exists
 only so resolution logic can be tested without a real register.
 """
 
@@ -60,7 +60,7 @@ def build_default_registry() -> AdapterRegistry:
 
 class FakeRegisterAdapter:
     """Test double behind the register-adapter interface. Returns its canned
-    candidates; the resolver â€” not the adapter â€” decides exactness/ambiguity."""
+    candidates; the resolver — not the adapter — decides exactness/ambiguity."""
 
     def __init__(self, *, adapter_id: str = "fake-register", jurisdictions=("GB",), candidates=()):
         self.id = adapter_id

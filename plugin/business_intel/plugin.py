@@ -1,4 +1,4 @@
-﻿"""Plugin registration with the Hermes host.
+"""Plugin registration with the Hermes host.
 
 Registration stays thin: schemas/handlers live in tools.py (host-independent,
 unit-tested without Hermes); this module only adapts them to the host --
